@@ -1,0 +1,33 @@
+{
+  "tagline": "Um quebra-cabeça em papel de arroz para jogar com um só toque",
+  "nav_support": "Suporte",
+  "support_title": "Suporte",
+  "support_intro": "{app} roda inteiramente no seu dispositivo, sem precisar de conta nem de conexão com a internet. Se algo der errado ou você tiver alguma sugestão, <a href=\"{issues}\">escreva para a gente por aqui</a>. Informe a versão do jogo (última linha em “{settings}”) e o modelo do seu iPhone.",
+  "faq1_q": "Você comprou o jogo completo, mas as fases continuam bloqueadas?",
+  "faq1_a": "Acesse {settings} › {full} › {restore} usando a mesma Conta Apple que você usou na compra. Com o Compartilhamento Familiar, os outros integrantes do seu grupo familiar também podem restaurar a compra.",
+  "faq2_q": "Vai trocar de celular e quer manter suas estrelas?",
+  "faq2_a": "No celular antigo, acesse {settings} › {backup} e copie o código. No novo, acesse {settings} › {import} e cole o código. Para restaurar o jogo completo pela App Store, siga as instruções acima.",
+  "faq3_q": "Quer apagar seus dados?",
+  "faq3_a": "Todos os dados ficam no seu dispositivo. Acesse {settings} › {reset} ou apague o app.",
+  "updated": "Última atualização: {date}",
+  "privacy_intro": "{app} é um jogo de quebra-cabeça offline. Ele <b>não coleta, transmite nem compartilha</b> nenhum dado pessoal.",
+  "privacy_items": [
+    "Sem contas, anúncios, análise de uso ou rastreamento.",
+    "Seu progresso (estrelas, melhores pontuações e ajustes de som e idioma) fica salvo apenas no seu dispositivo. Ao apagar o app, você também apaga seu progresso.",
+    "O jogo funciona sem conexão com a internet.",
+    "A Apple processa a compra do jogo completo por meio da sua Conta Apple. O jogo nunca tem acesso aos seus dados de pagamento.",
+    "Os códigos de backup do seu progresso são gerados no seu dispositivo e só vão para onde você os cola.",
+    "Se você ativar “{remind}”, o iPhone exibirá uma notificação local sem usar a rede. Você pode desativar o lembrete a qualquer momento em “{settings}”.",
+    "O jogo é adequado para todas as idades. Não coletamos dados que sabemos ser de crianças."
+  ],
+  "privacy_change": "Se esta política mudar, atualizaremos esta página e indicaremos a nova data.",
+  "terms_items": [
+    "<b>Licença.</b> Você pode usar o app para fins pessoais e não comerciais em dispositivos Apple de sua propriedade ou sob seu controle, de acordo com o Contrato de Licença Padrão de Aplicativo Licenciado para Usuário Final (EULA) da Apple: <a href=\"{eula}\">apple.com/legal/internet-services/itunes/dev/stdeula</a>.",
+    "<b>Conteúdo.</b> As ilustrações, os sons, as fases e os textos do jogo pertencem aos criadores de {app}. É proibido copiar, revender ou redistribuir esse conteúdo sem permissão.",
+    "<b>Compras.</b> Você adquire o jogo completo com um único pagamento pela App Store. A Apple processa os reembolsos de acordo com as próprias políticas.",
+    "<b>Isenção de responsabilidade.</b> O jogo é fornecido “no estado em que se encontra”. Fazemos o possível para que funcione corretamente, mas não podemos garantir que esteja livre de erros e não nos responsabilizamos pela perda do seu progresso. Para mantê-lo, use “{backup}”.",
+    "<b>Alterações.</b> Estes termos podem ser atualizados a cada nova versão do jogo. Esta página mostra a data da última alteração."
+  ],
+  "translation_note": "Esta página é uma tradução. Em caso de divergência com a versão em inglês, prevalece a versão em inglês.",
+  "languages": "Idiomas"
+}

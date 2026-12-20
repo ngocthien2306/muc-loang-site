@@ -1,0 +1,33 @@
+{
+  "tagline": "Un jeu de réflexion sur papier de riz où une seule pression suffit",
+  "nav_support": "Assistance",
+  "support_title": "Assistance",
+  "support_intro": "{app} fonctionne entièrement sur votre appareil, sans compte ni connexion Internet. En cas de problème ou pour nous faire part de vos remarques, <a href=\"{issues}\">écrivez-nous ici</a> en précisant la version du jeu (dernière ligne dans « {settings} ») et le modèle de votre iPhone.",
+  "faq1_q": "Vous avez acheté le jeu complet, mais des niveaux sont toujours verrouillés ?",
+  "faq1_a": "Accédez à {settings} › {full} › {restore} avec le compte Apple utilisé pour l’achat. Si vous utilisez le partage familial, les autres membres de votre groupe familial peuvent aussi restaurer l’achat.",
+  "faq2_q": "Vous changez de téléphone et souhaitez garder vos étoiles ?",
+  "faq2_a": "Sur l’ancien téléphone, accédez à {settings} › {backup} et copiez le code. Sur le nouveau, accédez à {settings} › {import} et collez le code. Pour restaurer le jeu complet via l’App Store, suivez les instructions ci-dessus.",
+  "faq3_q": "Vous souhaitez supprimer vos données ?",
+  "faq3_a": "Toutes vos données restent sur votre appareil. Accédez à {settings} › {reset} ou supprimez l’app.",
+  "updated": "Dernière mise à jour : {date}",
+  "privacy_intro": "{app} est un jeu de réflexion hors ligne. Il <b>ne collecte, ne transmet et ne partage</b> aucune donnée personnelle.",
+  "privacy_items": [
+    "Aucun compte, aucune publicité, aucune analyse d’utilisation, aucun suivi.",
+    "Votre progression (étoiles, meilleurs scores, réglages du son et de la langue) est enregistrée uniquement sur votre appareil. Si vous supprimez l’app, votre progression est également effacée.",
+    "Le jeu fonctionne sans connexion Internet.",
+    "Apple gère l’achat du jeu complet via votre compte Apple. Le jeu n’a jamais accès à vos informations de paiement.",
+    "Les codes de sauvegarde de votre progression sont générés sur votre appareil et ne sont transmis qu’aux endroits où vous les collez.",
+    "Si vous activez « {remind} », votre iPhone affiche une notification locale sans passer par le réseau. Vous pouvez désactiver ce rappel à tout moment dans « {settings} ».",
+    "Le jeu convient à tous les âges et ne collecte pas sciemment de données auprès des enfants."
+  ],
+  "privacy_change": "Si cette politique change, nous mettrons cette page à jour et y indiquerons la nouvelle date.",
+  "terms_items": [
+    "<b>Licence.</b> Vous pouvez utiliser l’app à des fins personnelles et non commerciales sur les appareils Apple que vous possédez ou contrôlez, conformément au contrat de licence standard d’Apple destiné à l’utilisateur final d’une application sous licence (EULA) : <a href=\"{eula}\">apple.com/legal/internet-services/itunes/dev/stdeula</a>.",
+    "<b>Contenu.</b> Les illustrations, les sons, les niveaux et les textes du jeu appartiennent aux créateurs du jeu {app}. Il est interdit de les copier, de les revendre ou de les redistribuer sans autorisation.",
+    "<b>Achats.</b> Le jeu complet s’achète en une seule fois sur l’App Store. Apple gère les remboursements selon ses propres règles.",
+    "<b>Exclusion de responsabilité.</b> Le jeu est fourni « en l’état ». Nous veillons à son bon fonctionnement, mais nous ne pouvons pas garantir qu’il soit exempt de bugs. Nous déclinons toute responsabilité en cas de perte de votre progression. Pour la conserver, utilisez « {backup} ».",
+    "<b>Modifications.</b> Ces conditions peuvent être mises à jour à la sortie de nouvelles versions du jeu. La date de la dernière modification figure sur cette page."
+  ],
+  "translation_note": "Cette page est une traduction. En cas de divergence avec la version anglaise, cette dernière fait foi.",
+  "languages": "Langues"
+}

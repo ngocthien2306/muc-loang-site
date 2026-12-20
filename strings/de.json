@@ -1,0 +1,33 @@
+{
+  "tagline": "Ein Puzzlespiel auf Reispapier, bei dem ein Fingertipp genügt",
+  "nav_support": "Hilfe",
+  "support_title": "Hilfe",
+  "support_intro": "{app} läuft vollständig auf deinem Gerät. Du brauchst weder ein Konto noch eine Internetverbindung. Wenn etwas nicht funktioniert oder du uns Feedback geben möchtest, <a href=\"{issues}\">schreib uns hier</a>. Gib bitte die Spielversion (letzte Zeile unter „{settings}“) und dein iPhone-Modell an.",
+  "faq1_q": "Du hast die Vollversion gekauft, aber Level sind noch gesperrt?",
+  "faq1_a": "Gehe zu {settings} › {full} › {restore}. Verwende denselben Apple Account wie beim Kauf. Mit der Familienfreigabe können auch die anderen Mitglieder deiner Familiengruppe den Kauf wiederherstellen.",
+  "faq2_q": "Du wechselst auf ein neues Handy und möchtest deine Sterne behalten?",
+  "faq2_a": "Gehe auf dem alten Handy zu {settings} › {backup} und kopiere den Code. Gehe auf dem neuen Handy zu {settings} › {import} und füge den Code ein. Die Vollversion selbst stellst du wie oben beschrieben über den App Store wieder her.",
+  "faq3_q": "Du möchtest deine Daten löschen?",
+  "faq3_a": "Alle Daten bleiben auf deinem Gerät. Gehe zu {settings} › {reset} oder lösche die App.",
+  "updated": "Zuletzt aktualisiert am {date}",
+  "privacy_intro": "{app} ist ein Offline-Puzzlespiel. Es <b>erhebt, übermittelt oder teilt</b> keinerlei personenbezogene Daten.",
+  "privacy_items": [
+    "Keine Konten, keine Werbung, keine Nutzungsanalyse, kein Tracking.",
+    "Dein Spielstand (Sterne, Bestleistungen, Ton- und Spracheinstellungen) wird nur auf deinem Gerät gespeichert. Wenn du die App löschst, wird auch dein Spielstand gelöscht.",
+    "Das Spiel funktioniert ohne Internetverbindung.",
+    "Apple wickelt den Kauf der Vollversion über deinen Apple Account ab. Das Spiel erhält zu keinem Zeitpunkt Zugriff auf deine Zahlungsdaten.",
+    "Die Sicherungscodes für deinen Spielstand werden auf deinem Gerät erstellt und gelangen nur dorthin, wo du sie einfügst.",
+    "Wenn du „{remind}“ aktivierst, erinnert dich dein iPhone mit einer lokalen Mitteilung. Dafür ist keine Netzwerkverbindung nötig. Du kannst die Erinnerung jederzeit unter „{settings}“ ausschalten.",
+    "Das Spiel ist für alle Altersgruppen geeignet. Wir erheben nicht wissentlich Daten von Kindern."
+  ],
+  "privacy_change": "Wenn sich diese Datenschutzerklärung ändert, aktualisieren wir diese Seite und das darauf angegebene Datum.",
+  "terms_items": [
+    "<b>Lizenz.</b> Gemäß Apples Standard-Lizenzvereinbarung für Endnutzer lizenzierter Apps (EULA) darfst du die App für persönliche, nicht kommerzielle Zwecke auf Apple-Geräten nutzen, die dir gehören oder über die du die Kontrolle hast: <a href=\"{eula}\">apple.com/legal/internet-services/itunes/dev/stdeula</a>.",
+    "<b>Inhalte.</b> Die Grafiken, Klänge, Level und Texte des Spiels gehören den Urhebern von {app}. Du darfst sie ohne Erlaubnis weder kopieren noch weiterverkaufen oder weiterverbreiten.",
+    "<b>Käufe.</b> Die Vollversion ist als einmaliger Kauf im App Store erhältlich. Apple bearbeitet Rückerstattungen nach eigenen Richtlinien.",
+    "<b>Haftungsausschluss.</b> Das Spiel wird „wie besehen“ bereitgestellt. Wir bemühen uns um einen reibungslosen Betrieb, können aber nicht garantieren, dass das Spiel fehlerfrei ist. Wir haften nicht für den Verlust deines Spielstands. Wenn du ihn behalten möchtest, nutze „{backup}“.",
+    "<b>Änderungen.</b> Mit neuen Versionen können sich diese Bedingungen ändern. Auf dieser Seite findest du das Datum der letzten Änderung."
+  ],
+  "translation_note": "Diese Seite ist eine Übersetzung. Bei Abweichungen von der englischen Fassung ist die englische Fassung maßgeblich.",
+  "languages": "Sprachen"
+}

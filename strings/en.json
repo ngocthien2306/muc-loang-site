@@ -1,0 +1,33 @@
+{
+  "tagline": "A one-tap puzzle game on rice paper",
+  "nav_support": "Support",
+  "support_title": "Support",
+  "support_intro": "{app} runs entirely on your device, with no account or network needed. If something goes wrong or you have feedback, please <a href=\"{issues}\">send it to us here</a>, with the game version ({settings}, last line) and your iPhone model.",
+  "faq1_q": "Bought the full game but levels are still locked?",
+  "faq1_a": "Go to {settings} › {full} › {restore}, using the same Apple Account you bought it with. With Family Sharing, members of your family group can restore it too.",
+  "faq2_q": "Moving to a new phone and want to keep your stars?",
+  "faq2_a": "On the old phone: {settings} › {backup}, then copy the code. On the new phone: {settings} › {import}, then paste it in. The full game itself is restored through the App Store as above.",
+  "faq3_q": "Want to delete your data?",
+  "faq3_a": "All data stays on your device. Go to {settings} › {reset}, or delete the app.",
+  "updated": "Last updated: {date}",
+  "privacy_intro": "{app} is an offline puzzle game. It <b>does not collect, transmit or share</b> any personal data.",
+  "privacy_items": [
+    "No accounts, no ads, no analytics, no tracking.",
+    "Your progress (stars, best scores, sound and language settings) is stored only on your device. Deleting the app deletes it.",
+    "The game works without an internet connection.",
+    "Purchases of the full game are handled by Apple through your Apple Account. The game never sees your payment details.",
+    "Progress backup codes are created on your device and only go where you paste them.",
+    "If you turn on “{remind}”, it is a local iPhone notification with no network involved. You can turn it off in {settings} at any time.",
+    "The game is suitable for all ages and does not knowingly collect data from children."
+  ],
+  "privacy_change": "If this policy changes, this page will be updated with a new date.",
+  "terms_items": [
+    "<b>License.</b> You may use the app for personal, non-commercial purposes on Apple devices you own or control, under Apple’s Standard Licensed Application End User License Agreement (EULA): <a href=\"{eula}\">apple.com/legal/internet-services/itunes/dev/stdeula</a>.",
+    "<b>Content.</b> The art, sound, levels and text in the game belong to the makers of {app}. Do not copy, resell or redistribute them without permission.",
+    "<b>Purchases.</b> The full game is a one-time purchase through the App Store. Refunds are handled by Apple under its own policies.",
+    "<b>Disclaimer.</b> The game is provided “as is”. We try to keep it working correctly but cannot guarantee it is free of bugs, and we are not responsible for lost progress. Use “{backup}” if you want to keep it.",
+    "<b>Changes.</b> These terms may be updated with new versions. This page shows the date of the last change."
+  ],
+  "translation_note": "This page is a translation. If it differs from the English version, the English version applies.",
+  "languages": "Languages"
+}

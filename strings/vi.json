@@ -1,0 +1,33 @@
+{
+  "tagline": "Trò chơi giải đố một chạm trên giấy dó",
+  "nav_support": "Hỗ trợ",
+  "support_title": "Hỗ trợ",
+  "support_intro": "{app} chạy hoàn toàn trên máy, không cần tài khoản hay mạng. Nếu gặp lỗi hoặc có góp ý, hãy <a href=\"{issues}\">gửi cho chúng tôi tại đây</a>, kèm phiên bản game ({settings}, dòng cuối) và mẫu iPhone.",
+  "faq1_q": "Đã mua bản đầy đủ nhưng các ải vẫn khoá?",
+  "faq1_a": "Vào {settings} › {full} › {restore}, dùng đúng tài khoản Apple đã mua. Nếu bạn dùng Chia sẻ trong gia đình, người trong nhóm cũng khôi phục được.",
+  "faq2_q": "Đổi máy mà muốn giữ sao và kỷ lục?",
+  "faq2_a": "Ở máy cũ: {settings} › {backup}, rồi sao chép mã. Ở máy mới: {settings} › {import}, rồi dán mã vào. Bản đầy đủ thì khôi phục qua App Store như ở trên.",
+  "faq3_q": "Muốn xoá dữ liệu?",
+  "faq3_a": "Mọi dữ liệu chỉ nằm trên máy bạn. Vào {settings} › {reset}, hoặc xoá ứng dụng.",
+  "updated": "Cập nhật: {date}",
+  "privacy_intro": "{app} là trò chơi giải đố chơi ngoại tuyến. Trò chơi <b>không thu thập, không gửi đi và không chia sẻ</b> bất kỳ dữ liệu cá nhân nào.",
+  "privacy_items": [
+    "Không có tài khoản, không quảng cáo, không công cụ phân tích, không theo dõi.",
+    "Tiến trình chơi (số sao, kỷ lục, tuỳ chọn âm thanh và ngôn ngữ) chỉ được lưu trên chính thiết bị của bạn. Xoá ứng dụng là xoá hết.",
+    "Trò chơi không cần kết nối mạng.",
+    "Việc mua bản đầy đủ do Apple xử lý qua tài khoản Apple của bạn. Trò chơi không bao giờ thấy thông tin thanh toán của bạn.",
+    "Mã sao lưu tiến trình được tạo ngay trên máy và chỉ đi tới nơi bạn tự dán nó vào.",
+    "Nếu bạn bật “{remind}”, lời nhắc là thông báo cục bộ của iPhone, không qua mạng. Tắt trong {settings} lúc nào cũng được.",
+    "Trò chơi phù hợp mọi lứa tuổi và không cố ý thu thập dữ liệu của trẻ em."
+  ],
+  "privacy_change": "Nếu chính sách này thay đổi, trang này sẽ được cập nhật kèm ngày sửa.",
+  "terms_items": [
+    "<b>Giấy phép.</b> Bạn được dùng ứng dụng cho mục đích cá nhân, không thương mại, trên các thiết bị Apple mà bạn sở hữu hoặc điều khiển, theo Thoả thuận cấp phép tiêu chuẩn cho người dùng cuối (EULA) của Apple: <a href=\"{eula}\">apple.com/legal/internet-services/itunes/dev/stdeula</a>.",
+    "<b>Nội dung.</b> Hình, âm thanh, ải và chữ trong trò chơi thuộc về người làm ra {app}. Không sao chép, bán lại hay phát hành lại khi chưa được cho phép.",
+    "<b>Mua hàng.</b> Bản đầy đủ là mua một lần qua App Store. Việc hoàn tiền do Apple xử lý theo chính sách của Apple.",
+    "<b>Miễn trừ.</b> Trò chơi được cung cấp “như hiện có”. Chúng tôi cố gắng để trò chơi chạy đúng nhưng không bảo đảm không có lỗi, và không chịu trách nhiệm cho việc mất tiến trình. Hãy dùng “{backup}” nếu cần giữ.",
+    "<b>Thay đổi.</b> Điều khoản có thể được cập nhật cùng các phiên bản mới. Trang này ghi ngày sửa gần nhất."
+  ],
+  "translation_note": "Trang này là bản dịch. Nếu có khác biệt với bản tiếng Anh, bản tiếng Anh được áp dụng.",
+  "languages": "Ngôn ngữ"
+}

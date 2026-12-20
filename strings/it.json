@@ -1,0 +1,33 @@
+{
+  "tagline": "Un rompicapo su carta di riso da giocare con un solo tocco",
+  "nav_support": "Assistenza",
+  "support_title": "Assistenza",
+  "support_intro": "{app} funziona interamente sul tuo dispositivo, senza bisogno di un account o di una connessione a internet. Se qualcosa non funziona o hai un suggerimento, <a href=\"{issues}\">scrivici qui</a> indicando la versione del gioco (ultima riga in «{settings}») e il modello del tuo iPhone.",
+  "faq1_q": "Hai acquistato il gioco completo ma i livelli sono ancora bloccati?",
+  "faq1_a": "Vai su {settings} › {full} › {restore} e usa lo stesso Apple Account con cui hai effettuato l’acquisto. Se usi «In famiglia», anche gli altri membri del tuo gruppo familiare possono ripristinare l’acquisto.",
+  "faq2_q": "Cambi telefono e vuoi conservare le tue stelle?",
+  "faq2_a": "Sul vecchio telefono, vai su {settings} › {backup} e copia il codice. Sul nuovo, vai su {settings} › {import} e incolla il codice. Per ripristinare il gioco completo tramite l’App Store, segui le istruzioni qui sopra.",
+  "faq3_q": "Vuoi eliminare i tuoi dati?",
+  "faq3_a": "Tutti i dati restano sul tuo dispositivo. Vai su {settings} › {reset} oppure elimina l’app.",
+  "updated": "Ultimo aggiornamento: {date}",
+  "privacy_intro": "{app} è un rompicapo offline. <b>Non raccoglie, non trasmette e non condivide</b> alcun dato personale.",
+  "privacy_items": [
+    "Nessun account, nessuna pubblicità, nessuna analisi dell’utilizzo, nessun tracciamento.",
+    "I tuoi progressi (stelle, punteggi migliori, impostazioni audio e della lingua) vengono salvati solo sul tuo dispositivo. Se elimini l’app, elimini anche i progressi.",
+    "Il gioco funziona senza connessione a internet.",
+    "Apple gestisce l’acquisto del gioco completo tramite il tuo Apple Account. Il gioco non ha mai accesso ai tuoi dati di pagamento.",
+    "I codici di backup dei tuoi progressi vengono generati sul tuo dispositivo e finiscono solo dove li incolli.",
+    "Se attivi «{remind}», il tuo iPhone mostra una notifica locale senza usare la rete. Puoi disattivare il promemoria in qualsiasi momento in «{settings}».",
+    "Il gioco è adatto a tutte le età e non raccoglie consapevolmente dati dei bambini."
+  ],
+  "privacy_change": "Se questa informativa cambia, aggiorneremo la pagina indicando la nuova data.",
+  "terms_items": [
+    "<b>Licenza.</b> Puoi usare l’app per scopi personali e non commerciali sui dispositivi Apple di tua proprietà o sotto il tuo controllo, in conformità al contratto di licenza standard di Apple per l’utente finale di applicazioni concesse in licenza (EULA): <a href=\"{eula}\">apple.com/legal/internet-services/itunes/dev/stdeula</a>.",
+    "<b>Contenuti.</b> Le illustrazioni, i suoni, i livelli e i testi del gioco appartengono ai creatori del gioco {app}. Non puoi copiarli, rivenderli o ridistribuirli senza autorizzazione.",
+    "<b>Acquisti.</b> Il gioco completo si acquista con un pagamento unico sull’App Store. Apple gestisce i rimborsi secondo le proprie politiche.",
+    "<b>Esclusione di responsabilità.</b> Il gioco viene fornito «così com’è». Ci impegniamo a farlo funzionare correttamente, ma non possiamo garantire che sia privo di errori e non siamo responsabili dell’eventuale perdita dei tuoi progressi. Per conservarli, usa «{backup}».",
+    "<b>Modifiche.</b> Questi termini possono essere aggiornati con le nuove versioni del gioco. La data dell’ultima modifica è riportata su questa pagina."
+  ],
+  "translation_note": "Questa pagina è una traduzione. In caso di discrepanze rispetto alla versione inglese, prevale la versione inglese.",
+  "languages": "Lingue"
+}
