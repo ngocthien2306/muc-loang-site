@@ -141,5 +141,18 @@
     "remind": "Nhắc chơi mỗi tối",
     "lang_name": "Tiếng Việt",
     "app": "Mực Loang"
+  },
+  "tw": {
+    "settings": "設定",
+    "full": "完整版",
+    "restore": "恢復購買",
+    "backup": "備份進度",
+    "import": "用備份碼還原進度",
+    "reset": "重設進度",
+    "privacy": "隱私權政策",
+    "terms": "使用條款",
+    "remind": "晚間提醒",
+    "lang_name": "繁體中文",
+    "app": "Ink Bloom"
   }
 }

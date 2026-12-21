@@ -16,7 +16,7 @@ DATE = '2026-12-20'
 ISSUES = 'https://github.com/ngocthien2306/muc-loang-site/issues/new'
 EULA = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/'
 # thứ tự giống danh sách ngôn ngữ trong game; mã thư mục, mã lang của HTML
-LANGS = [('en', 'en'), ('vi', 'vi'), ('de', 'de'), ('es', 'es'), ('fr', 'fr'), ('it', 'it'), ('pt', 'pt-BR'), ('ru', 'ru'), ('zh', 'zh-Hans'), ('ja', 'ja'), ('ko', 'ko')]
+LANGS = [('en', 'en'), ('vi', 'vi'), ('de', 'de'), ('es', 'es'), ('fr', 'fr'), ('it', 'it'), ('pt', 'pt-BR'), ('ru', 'ru'), ('zh', 'zh-Hans'), ('tw', 'zh-Hant'), ('ja', 'ja'), ('ko', 'ko')]
 PAGES = ['index', 'privacy', 'terms']
 
 terms = json.loads((ROOT / 'strings/_game_terms.json').read_text())
